@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header>
+        <h1>Admin Dashboard</h1>
+    </header>
+
+    <main>
+        <section class="admin-card">
+            <h2>Add New Resource</h2>
+            <form id="upload-form">
+                <div class="form-group">
+                    <label for="title">Resource Title</label>
+                    <input type="text" id="title" name="title" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="type">Resource Type</label>
+                    <select id="type" name="type">
+                        <option value="Textbook">Textbook</option>
+                        <option value="Research Paper">Research Paper</option>
+                        <option value="Study Guide">Study Guide</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="file-upload">Upload File</label>
+                    <input type="file" id="file-upload" name="file-upload">
+                </div>
+
+                <button type="submit" class="submit-btn">Upload Resource</button>
+            </form>
+        </section>
+
+        <section class="admin-card">
+            <h2>Manage Existing Resources</h2>
+            
+            <ul class="resource-manage-list">
+                <li>
+                    <span>Introduction to Physics</span>
+                    <div class="manage-buttons">
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </div>
+                </li>
+                <li>
+                    <span>The Future of Artificial Intelligence</span>
+                    <div class="manage-buttons">
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </div>
+                </li>
+                <li>
+                    <span>Calculus I - Complete Study Guide</span>
+                    <div class="manage-buttons">
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <a href="index.html" class="back-link">&larr; Back to Main Library</a>
+    </main>
+    
+    <script src="admin.js"></script>
+</body>
+</html>
